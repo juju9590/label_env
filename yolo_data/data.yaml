@@ -1,0 +1,7 @@
+names:
+- Normal_Vehicle
+- Something_Else
+- WrongWay_Vehicle
+nc: 3
+train: ../yolo_data/train/images
+val: ../yolo_data/val/images
